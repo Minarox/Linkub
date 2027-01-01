@@ -204,8 +204,8 @@ importers:
         specifier: ^7.3.8
         version: 7.3.8(@types/node@24.19.2)(yaml@2.9.1)
       astro-compressor:
-        specifier: ^2.0.1
-        version: 2.0.1
+        specifier: ^2.0.2
+        version: 2.0.2
       astro-font:
         specifier: ^1.2.0
         version: 1.2.0
@@ -968,9 +968,9 @@ packages:
   ast-v8-to-istanbul@1.0.7:
     resolution: {integrity: sha512-kFL68AG6ajd8fg248zwM9GQrUWEp79gsmjum34OEXjs4yHuUMZfYKwOLW9GMmB4oNvVrj+EAGxsP7ye2UR9UlA==}
 
-  astro-compressor@2.0.1:
-    resolution: {integrity: sha512-4dgQUlhBkwuRMfGRjFh52s5YO9fKkcgmdzCXsbFPFt/f2Uu1XWsrLmHsdt7/en2F8Wqd65CHVeOHmbpBXFFg4g==}
-    engines: {node: '>=24'}
+  astro-compressor@2.0.2:
+    resolution: {integrity: sha512-/i2kxqBScVIIlwoyNRujMLE2fJ+N/MKR8Bkqa3Ev9w3+lh3Ca/cFZ1RniURwSLsQiXZHNpHk7sudoIfuMPSW9g==}
+    engines: {node: ^24.14.0 || >=25.4.0}
 
   astro-font@1.2.0:
     resolution: {integrity: sha512-Jcgag+vUQQIlw/RBMrQ+lsDc+m0Weyjke3+ilK9lWIJVkTn24jUKBS0FE7Zi+ojDMVSyasJ8HEmHzKizJL3SkA==}
@@ -2664,7 +2664,7 @@ snapshots:
       estree-walker: 3.0.3
       js-tokens: 10.0.0
 
-  astro-compressor@2.0.1: {}
+  astro-compressor@2.0.2: {}
 
   astro-font@1.2.0: {}
 

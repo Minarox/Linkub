@@ -38,7 +38,7 @@
         "astro-icon": "^1.2.0",
         "astro-meta-tags": "^0.4.1",
         "astro-seo": "^1.2.0",
-        "sharp": "^0.35.5"
+        "sharp": "^0.35.6"
     },
     "devDependencies": {
         "@astrojs/check": "^0.9.10",
